@@ -1,4 +1,4 @@
-See [Wpmudev](https://premium.wpmudev.org/blog/create-custom-wordpress-widget/), [developer.wordpress](https://developer.wordpress.org/themes/functionality/widgets/), [sidebar register $arg](https://codex.wordpress.org/Function_Reference/register_sidebar), [widget API](https://codex.wordpress.org/Widgets_API)
+See [Wpmudev](https://premium.wpmudev.org/blog/create-custom-wordpress-widget/), [developer.wordpress](https://developer.wordpress.org/themes/functionality/widgets/), [sidebar register $arg](https://codex.wordpress.org/Function_Reference/register_sidebar), [widget API](https://codex.wordpress.org/Widgets_API), [the_widget()](https://codex.wordpress.org/Function_Reference/the_widget)
 
 A widget class is used to register and add methods to the widget and the `add_action()` hook is added after the class. A widget can be added inside the functions.php but is commonly added inside a plugin. In this case I add it to the basic-plugin.php I made for this repo
 
