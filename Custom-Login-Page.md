@@ -1,4 +1,4 @@
-See [codex](https://codex.wordpress.org/Customizing_the_Login_Form), [wpmudev](https://premium.wpmudev.org/blog/customize-login-page/) for more information. Customizing login page includes http://example.dev/wp-login.php and also when inside admin and logged out from another tab will pop up a login form. 
+See [codex](https://codex.wordpress.org/Customizing_the_Login_Form), [wpmudev](https://premium.wpmudev.org/blog/customize-login-page/),[login_head()](https://codex.wordpress.org/Plugin_API/Action_Reference/login_head), [login_enqueue_scripts](https://developer.wordpress.org/reference/hooks/login_enqueue_scripts/) for more information. Customizing login page includes http://example.dev/wp-login.php and also when inside admin and logged out from another tab will pop up a login form. 
 
 ```php
 /*add logo code to wordpress login - this to modify the FORCE LOGIN plugin */
